@@ -50,7 +50,7 @@ To provide a technique to help people recover from Post Covid Fatigue.
 
 The *key feature* is that it helps avoid the 'Boom and Bust' pattern associated with fatigue related recoveries.
 
-It worked for me, as I'm very goal focussed. It's not suitable for all. I've documented it as a method to follow.
+It takes time, but helped me make a full recovery. I've documented it as a method to follow.
 
 The intention is for this to be used in conjunction with other rehabilitation techniques, including addressing mental health.
 
