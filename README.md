@@ -225,4 +225,4 @@ Here's my fitbit data as evidence.
 &nbsp;
 ## Overall
 
-Overall, this technique has proved a good framework to help build back up following Covid.
+Overall, this technique has proved a good framework to help build back up following Covid. More details of my daily routines can be found [here](https://github.com/JoJoPages/jojopages.github.io/blob/main/long-covid-log.md).
