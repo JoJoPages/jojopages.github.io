@@ -4,6 +4,8 @@
 
 &nbsp;
 
+This was used as a key part of my [overall recovery](https://github.com/JoJoPages/jojopages.github.io/blob/main/long-covid-log.md).
+
 # TLDR - Quick Start
 
 This is a 3 step approach:
