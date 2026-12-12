@@ -224,4 +224,4 @@ Here's my fitbit data as evidence.
 &nbsp;
 ## Overall
 
-Overall, this technique has proved a good framework to help build back up following Covid. It's not for everyone, but it worked for me.
+Overall, this technique has proved a good framework to help build back up following Covid.
