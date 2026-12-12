@@ -68,7 +68,7 @@ Not working was very stressful for me. In fact, I'd say it was more stressful th
 
 My workplace had a lean contract, so I wasn't entitled to sick pay. We worked out a way to get by for a few months, then I tried hard to cut it out of my mind. We'd cross any future bridge when needed. This was hard, but clearing my mind was critical to recovery.
 
-When I did return to work, I started using a computer without going to work. Then I started 2h a day. I built up, but using my own time to extend the day more, so I knew when it would be safe to increase my work hours.
+Before returning to work, I started using a computer without going to work. Then I started 2h a day. I built up, but using my own time to extend the day more, so I knew when it would be safe to increase my work hours.
 
 &nbsp;
 
