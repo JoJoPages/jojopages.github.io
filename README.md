@@ -89,6 +89,7 @@ This is not a 'quick fix'. Convalescence takes time. That said, I noticed signif
 2. Stick to the [Steps Table Guide](#how-to-use-the-steps-table) even if you feel well. If you think you can bump up the number of steps, set that as the target for tomorrow, not today! 
 
 ### Notes
+- Recovering from fatigue can be hard on the mind. After recovering, I created a [Free Mental Heath Quick Start](https://github.com/JoJoPages/PrettyDarnFast/blob/main/20240502v1_Pretty%20Darn%20Fast_Book_Interactive_PDF_FINAL_signed.pdf) that might have some useful tips.
 
 - Fatigue may take up to 3 days to surface, so caution is key. 
 
