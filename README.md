@@ -84,7 +84,7 @@ This is not a 'quick fix'. Convalescence takes time. That said, I noticed signif
 
 ### Step 3 - Gradually Increase the number of steps
 
-1. Determine your next level of steps. Be cautious to start. There's nothing wrong with aiming for 50 or 100 more steps in a day! Do what feels right. As your baseline gets higher, you might be able to make the increments bigger.
+1. Determine your next level of steps. Be cautious to start. There's nothing wrong with aiming for 50 or 100 more steps in a day! Do what feels right. As your baseline gets higher, you might be able to make the increments bigger. Patience pays off in the long run, it's better to keep winning with smaller increments.
 
 2. Stick to the [Steps Table Guide](#how-to-use-the-steps-table) even if you feel well. If you think you can bump up the number of steps, set that as the target for tomorrow, not today! 
 
