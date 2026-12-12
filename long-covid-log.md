@@ -96,6 +96,8 @@ Being in the 'Now' feels like the last place you want to be, but mindfulness and
 
  [Practicing The Power of Now'](https://www.amazon.co.uk/Practising-Power-Now-Meditations-Exercises/dp/0340822538)
 
+Since recovery I also made a free [Mental Health Quick Start](https://github.com/JoJoPages/PrettyDarnFast/blob/main/20240502v1_Pretty%20Darn%20Fast_Book_Interactive_PDF_FINAL_signed.pdf)
+
 &nbsp;
 
 ### Hypnosis
